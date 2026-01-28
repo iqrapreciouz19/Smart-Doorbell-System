@@ -1,0 +1,9 @@
+Category,Quantity,References,Value,Stock Code,Unit Cost
+Resistors,2,"R1,R3",220,,
+Resistors,1,R2,10k,,
+Transistors,2,Q1-Q2,BC547,,
+Diodes,1,D1,LED-BLUE,,
+Miscellaneous,1,BUZ1,BUZZER,,
+Miscellaneous,1,J1,TBLOCK-M3,,
+Miscellaneous,1,PIR1,PIR SENSOR,,
+Miscellaneous,1,V1,5V,,
